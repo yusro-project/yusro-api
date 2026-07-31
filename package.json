@@ -47,7 +47,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.5.5",
     "@secretlint/secretlint-rule-preset-recommend": "11.2.4",
-    "@types/node": "26.1.1",
+    "@types/node": "26.1.2",
     "adm-zip": "0.6.0",
     "read-excel-file": "9.3.4",
     "secretlint": "11.2.4",
