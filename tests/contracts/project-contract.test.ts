@@ -172,7 +172,7 @@ test('Vercel entrypoint remains a small Fetch-compatible adapter', async () => {
   };
 
   assert.match(entrypoint, /export default app;/);
-  assert.ok(vercel.functions?.['src/index.ts']);
+  assert.ok(vercel.functions?.['api/index.ts']);
 });
 
 test('presigned transfers use a client-reachable endpoint and uploads bind content type', async () => {
